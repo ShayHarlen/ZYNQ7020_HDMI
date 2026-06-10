@@ -1,0 +1,58 @@
+#-----------------------------------------------------------
+# Webtalk v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# 
+# Start of session at: Mon Jul  1 11:35:03 2024
+# Process ID: 5428
+# Current directory: D:/zynq_ps/7020/19_hdmi_vdma/hdmi_show/hdmi_show.sdk/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: D:/zynq_ps/7020/19_hdmi_vdma/hdmi_show/hdmi_show.sdk/webtalk/webtalk.log
+# Journal file: D:/zynq_ps/7020/19_hdmi_vdma/hdmi_show/hdmi_show.sdk/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl
+# webtalk_init -webtalk_dir D:\\zynq_ps\\7020\\19_hdmi_vdma\\hdmi_show\\hdmi_show.sdk\\webtalk
+# webtalk_register_client -client project
+# webtalk_add_data -client project -key date_generated -value "2024-07-01 11:35:02" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key product_version -value "SDK v2018.3" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key build_version -value "2018.3" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key os_platform -value "amd64" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key registration_id -value "" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key tool_flow -value "SDK" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key beta -value "false" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key route_design -value "NA" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key target_family -value "NA" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key target_device -value "NA" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key target_package -value "NA" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key target_speed -value "NA" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key random_id -value "4a93topdn9sf1e4rqej47tuq11" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key project_id -value "2018.3_213" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key project_iteration -value "213" -context "software_version_and_target_device"
+# webtalk_add_data -client project -key os_name -value "Microsoft Windows 8 or later , 64-bit" -context "user_environment"
+# webtalk_add_data -client project -key os_release -value "major release  (build 9200)" -context "user_environment"
+# webtalk_add_data -client project -key cpu_name -value "13th Gen Intel(R) Core(TM) i5-13400F" -context "user_environment"
+# webtalk_add_data -client project -key cpu_speed -value "2496 MHz" -context "user_environment"
+# webtalk_add_data -client project -key total_processors -value "1" -context "user_environment"
+# webtalk_add_data -client project -key system_ram -value "17.026 GB" -context "user_environment"
+# webtalk_register_client -client sdk
+# webtalk_add_data -client sdk -key uid -value "1719804841010" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key isZynq -value "true" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key isZynqMP -value "false" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key Processors -value "2" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key VivadoVersion -value "2018.3" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key Arch -value "zynq" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key Device -value "7z020" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key IsHandoff -value "true" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key os -value "NA" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key apptemplate -value "NA" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key RecordType -value "HWCreation" -context "sdk\\\\hardware/1719804841010"
+# webtalk_add_data -client sdk -key uid -value "NA" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key RecordType -value "ToolUsage" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key BootgenCount -value "0" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key DebugCount -value "2" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key PerfCount -value "0" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key FlashCount -value "0" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key CrossTriggCount -value "0" -context "sdk\\\\bsp/1719804902670"
+# webtalk_add_data -client sdk -key QemuDebugCount -value "0" -context "sdk\\\\bsp/1719804902670"
+# webtalk_transmit -clientid 2776429542 -regid "" -xml D:\\zynq_ps\\7020\\19_hdmi_vdma\\hdmi_show\\hdmi_show.sdk\\webtalk\\usage_statistics_ext_sdk.xml -html D:\\zynq_ps\\7020\\19_hdmi_vdma\\hdmi_show\\hdmi_show.sdk\\webtalk\\usage_statistics_ext_sdk.html -wdm D:\\zynq_ps\\7020\\19_hdmi_vdma\\hdmi_show\\hdmi_show.sdk\\webtalk\\sdk_webtalk.wdm -intro "<H3>SDK Usage Report</H3><BR>"
+# webtalk_terminate
+INFO: [Common 17-206] Exiting Webtalk at Mon Jul  1 11:35:05 2024...

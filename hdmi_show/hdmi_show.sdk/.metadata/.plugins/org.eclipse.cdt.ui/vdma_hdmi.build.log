@@ -1,0 +1,8 @@
+18:08:30 **** Incremental Build of configuration Debug for project vdma_hdmi ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for 'main-build'.
+
+18:08:30 Build Finished (took 352ms)
+
